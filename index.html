@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Test and Study Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5; /* Google Forms-like background */
+        }
+        .form-container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background-color: white;
+            border-radius: 8px;
+            border-top: 10px solid #673AB7; /* Different color for practice */
+        }
+        .question-card {
+            background-color: white;
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+        }
+        .card-header {
+            padding: 1.5rem;
+            border-bottom: 1px solid #dadce0;
+        }
+        .input-field, .select-field {
+            width: 100%;
+            padding: 0.5rem 0;
+            border: none;
+            border-bottom: 1px solid #ccc;
+            background-color: transparent;
+            transition: border-color 0.3s;
+        }
+        .input-field:focus, .select-field:focus {
+            outline: none;
+            border-bottom: 2px solid #673AB7;
+        }
+        .textarea-field {
+             width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #fafafa;
+            transition: border-color 0.3s;
+            min-height: 100px;
+        }
+        .textarea-field:focus {
+            outline: none;
+            border-color: #673AB7;
+        }
+        .radio-label {
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .radio-label:hover {
+            background-color: #f8f9fa;
+        }
+        input[type="radio"] {
+             accent-color: #673AB7;
+        }
+        .translation {
+            color: #6b7280; /* Gray-500 */
+            font-style: italic;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="card-header">
+            <h1 class="text-3xl font-bold text-gray-800">Practice Test and Study Guide</h1>
+            <p class="text-lg text-gray-600">Examen d'Entraînement - Français 1</p>
+        </div>
+        <div class="p-6">
+            <!-- User Info -->
+            <div class="question-card">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="nom" class="text-lg font-medium text-gray-700">Nom</label>
+                        <input type="text" id="nom" class="input-field mt-2" placeholder="Votre nom complet">
+                    </div>
+                    <div>
+                        <label for="date" class="text-lg font-medium text-gray-700">Date</label>
+                        <input type="date" id="date" class="input-field mt-2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section I: Lecture -->
+            <div class="question-card">
+                <h2 class="text-xl font-semibold text-gray-800 mb-4">I. Lecture: “Deux Nouvelles Amies”</h2>
+                <div class="prose max-w-none p-4 bg-gray-50 rounded-md border border-gray-200">
+                    <p><strong>Salut! Je m'appelle Chloé.</strong> Je suis artiste. Je suis française, je viens de Lyon. J'habite dans un appartement avec mon amie, Léa. Léa n'est pas française. Elle est québécoise.</p>
+                    <p>Mon amie Léa est très créative. Elle a les cheveux roux et les yeux bleus. J'aime beaucoup Léa parce qu'elle est très gentille. Elle écrit toujours des poèmes.</p>
+                    <p>Nous travaillons beaucoup. Le soir (in the evening), nous ne sortons pas souvent. Nous préférons dessiner ou écouter de la musique.</p>
+                    <p>Je parle deux langues : le français, bien sûr, et aussi l'allemand. Je ne parle pas espagnol. Léa parle français et anglais.</p>
+                </div>
+                <p class="mt-4 mb-2 text-md font-medium text-gray-700">Lisez et répondez V (vrai) ou F (faux):</p>
+                <div id="section1">
+                    <div class="my-3">
+                        <p class="mb-2">1. Léa est française.</p>
+                        <div class="space-y-2">
+                           <label class="radio-label"><input type="radio" name="q1_1" value="V" class="mr-3"> Vrai</label>
+                           <label class="radio-label"><input type="radio" name="q1_1" value="F" class="mr-3"> Faux</label>
+                        </div>
+                    </div>
+                    <div class="my-3">
+                        <p class="mb-2">2. Léa est gentille.</p>
+                        <div class="space-y-2">
+                           <label class="radio-label"><input type="radio" name="q1_2" value="V" class="mr-3"> Vrai</label>
+                           <label class="radio-label"><input type="radio" name="q1_2" value="F" class="mr-3"> Faux</label>
+                        </div>
+                    </div>
+                     <div class="my-3">
+                        <p class="mb-2">3. Chloé et Léa préfèrent dessiner le soir.</p>
+                        <div class="space-y-2">
+                           <label class="radio-label"><input type="radio" name="q1_3" value="V" class="mr-3"> Vrai</label>
+                           <label class="radio-label"><input type="radio" name="q1_3" value="F" class="mr-3"> Faux</label>
+                        </div>
+                    </div>
+                    <div class="my-3">
+                        <p class="mb-2">4. Léa a les yeux bleus.</p>
+                        <div class="space-y-2">
+                           <label class="radio-label"><input type="radio" name="q1_4" value="V" class="mr-3"> Vrai</label>
+                           <label class="radio-label"><input type="radio" name="q1_4" value="F" class="mr-3"> Faux</label>
+                        </div>
+                    </div>
+                     <div class="my-3">
+                        <p class="mb-2">5. Chloé parle français et anglais.</p>
+                        <div class="space-y-2">
+                           <label class="radio-label"><input type="radio" name="q1_5" value="V" class="mr-3"> Vrai</label>
+                           <label class="radio-label"><input type="radio" name="q1_5" value="F" class="mr-3"> Faux</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section II: Questions personnelles -->
+            <div class="question-card">
+                 <h2 class="text-xl font-semibold text-gray-800 mb-4">II. Questions personnelles</h2>
+                 <p class="text-md font-medium text-gray-700 mb-4">Répondez aux questions suivantes (avec une phrase complète par question):</p>
+                 <div id="section2" class="space-y-6">
+                    <div><label class="font-medium">1. D'où venez-vous?</label><input type="text" class="input-field mt-2" placeholder="Votre réponse"></div>
+                    <div><label class="font-medium">2. Qu’est-ce que vous aimez faire le soir (3 activités) ?</label><input type="text" class="input-field mt-2" placeholder="Votre réponse"></div>
+                    <div><label class="font-medium">3. Quel âge avez-vous ?</label><input type="text" class="input-field mt-2" placeholder="Votre réponse"></div>
+                    <div><label class="font-medium">4. Comment est Selena Gomez? (3 adjectifs)</label><input type="text" class="input-field mt-2" placeholder="Votre réponse"></div>
+                    <div><label class="font-medium">5. Qu’est-ce que vous faites le vendredi (3 activités)?</label><input type="text" class="input-field mt-2" placeholder="Votre réponse"></div>
+                    <div><label class="font-medium">6. Avez-vous des cousins? Qu’est-ce qu’ils aiment faire ?</label><input type="text" class="input-field mt-2" placeholder="Votre réponse"></div>
+                    <div><label class="font-medium">7. Quelle est la date de Halloween?</label><input type="text" class="input-field mt-2" placeholder="Votre réponse"></div>
+                 </div>
+            </div>
+
+            <!-- Section III: Complétez le paragraphe -->
+            <div class="question-card">
+                <h2 class="text-xl font-semibold text-gray-800 mb-4">III. Complétez le paragraphe</h2>
+                <p class="text-md font-medium text-gray-700 mb-4">Complétez avec la forme correcte du verbe UNE FOIS:</p>
+                <div class="p-4 bg-gray-50 rounded-md border border-gray-200 mb-4">
+                    <p class="font-mono text-center">parler, être, faire, adorer, danser, aimer, rester, dîner, regarder, étudier</p>
+                </div>
+                <div id="section3" class="prose max-w-none">
+                    <p><strong>Julie:</strong> Salut Marc! Qu'est-ce que tu <input type="text" id="q3_1" class="input-field inline-block w-32"> la semaine?</p>
+                    <p><strong>Marc:</strong> Salut! En général, j'<input type="text" id="q3_2" class="input-field inline-block w-32"> beaucoup. J'<input type="text" id="q3_3" class="input-field inline-block w-32"> mes cours. Et toi?</p>
+                    <p><strong>Julie:</strong> Moi aussi. Est-ce que tu <input type="text" id="q3_4" class="input-field inline-block w-32"> sportif?</p>
+                    <p><strong>Marc:</strong> Oui, mais le vendredi soir, mes amis et moi, nous <input type="text" id="q3_5" class="input-field inline-block w-32"> au restaurant et après, nous <input type="text" id="q3_6" class="input-field inline-block w-32"> un film.</p>
+                    <p><strong>Julie:</strong> Super! Et le samedi? Moi, j'<input type="text" id="q3_7" class="input-field inline-block w-32"> la musique et je <input type="text" id="q3_8" class="input-field inline-block w-32"> beaucoup.</p>
+                    <p><strong>Marc:</strong> Ah non, pas moi. Je <input type="text" id="q3_9" class="input-field inline-block w-32"> à la maison. Je <input type="text" id="q3_10" class="input-field inline-block w-32"> avec mes amis en ligne.</p>
+                </div>
+            </div>
+            
+            <!-- Section IV: Quelle est la question? -->
+            <div class="question-card">
+                <h2 class="text-xl font-semibold text-gray-800 mb-4">IV. Une conversation entre amis</h2>
+                <p class="text-md font-medium text-gray-700 mb-4">Voilà la réponse. Quelle est la question?</p>
+                <div id="section4" class="space-y-6">
+                    <div>
+                        <p><strong>Marie:</strong> <input type="text" class="input-field" placeholder="Votre question..."></p>
+                        <p class="mt-1 ml-4"><strong>Paul:</strong> Ça va bien, merci.</p>
+                    </div>
+                     <div>
+                        <p><strong>Marie:</strong> <input type="text" class="input-field" placeholder="Votre question..."></p>
+                        <p class="mt-1 ml-4"><strong>Paul:</strong> Je suis de Paris.</p>
+                    </div>
+                     <div>
+                        <p><strong>Marie:</strong> <input type="text" class="input-field" placeholder="Votre question..."></p>
+                        <p class="mt-1 ml-4"><strong>Paul:</strong> Non, je suis étudiant en biologie.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section V: Articles et prépositions -->
+             <div class="question-card">
+                <h2 class="text-xl font-semibold text-gray-800 mb-4">V. Articles et prépositions</h2>
+                <p class="text-md font-medium text-gray-700 mb-4">Complétez le paragraphe suivant.</p>
+                <div id="section5" class="prose max-w-none">
+                    <p>Antoine et Claire habitent <input type="text" class="input-field inline-block w-20"> Montréal. Ce sont <input type="text" class="input-field inline-block w-20"> amis. Antoine est <input type="text" class="input-field inline-block w-20"> étudiant qui vient <input type="text" class="input-field inline-block w-20"> France. Claire a <input type="text" class="input-field inline-block w-20"> cours <input type="text" class="input-field inline-block w-20"> histoire. Dans la classe, il y a <input type="text" class="input-field inline-block w-20"> chaises et <input type="text" class="input-field inline-block w-20"> tableau. Il y a aussi <input type="text" class="input-field inline-block w-20"> livres intéressants, mais il n’y a pas <input type="text" class="input-field inline-block w-20"> ordinateur.</p>
+                </div>
+            </div>
+            
+             <!-- Section VI: Adjectifs possessifs -->
+             <div class="question-card">
+                <h2 class="text-xl font-semibold text-gray-800 mb-4">VI. Ma famille</h2>
+                <p class="text-md font-medium text-gray-700 mb-4">Complétez avec l’adjectif possessif logique et approprié.</p>
+                <div id="section6" class="prose max-w-none">
+                    <p>Je m’appelle Thomas. J’ai une sœur, Sophie. C’est <input type="text" class="input-field inline-block w-20"> sœur. <input type="text" class="input-field inline-block w-20"> parents sont professeurs. <input type="text" class="input-field inline-block w-20"> nom de famille est Martin. Sophie adore <input type="text" class="input-field inline-block w-20"> chat, Mimi. Moi, j’aime <input type="text" class="input-field inline-block w-20"> amis. <input type="text" class="input-field inline-block w-20"> amie, Chloé, est très sympa. Et vous, comment sont <input type="text" class="input-field inline-block w-20"> grands-parents? Et toi, comment est <input type="text" class="input-field inline-block w-20"> famille?</p>
+                </div>
+            </div>
+
+            <!-- Section VII: Composition -->
+            <div class="question-card">
+                <h2 class="text-xl font-semibold text-gray-800 mb-4">VII. Composition</h2>
+                <p class="text-md font-medium text-gray-700 mb-4">Décrivez une personne célèbre que vous admirez (10 phrases). D’où vient-il/elle? Comment est-il/elle? Décrivez son apparence physique et sa personnalité. Qu’est-ce qu’il/elle aime faire? Pourquoi est-ce que vous admirez cette personne?</p>
+                <div id="section7">
+                    <textarea class="textarea-field" placeholder="Commencez votre composition ici..."></textarea>
+                </div>
+            </div>
+            
+            <div class="mt-8 flex justify-end">
+                <button id="submitBtn" class="bg-[#673AB7] text-white font-bold py-3 px-8 rounded-md hover:bg-purple-700 transition-colors duration-300">
+                    Voir les réponses
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Results Modal -->
+    <div id="resultsModal" class="fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full hidden">
+        <div class="relative top-20 mx-auto p-5 border w-full max-w-4xl shadow-lg rounded-md bg-white">
+            <div class="mt-3 text-center">
+                 <h3 class="text-2xl leading-6 font-bold text-gray-900">Résultats de l'examen d'entraînement</h3>
+                 <div class="mt-4 px-7 py-3">
+                     <p id="score" class="text-xl font-semibold text-gray-800"></p>
+                     <div id="results-container" class="mt-4 text-left space-y-4">
+                        <!-- Results will be injected here -->
+                     </div>
+                 </div>
+                 <div class="items-center px-4 py-3">
+                     <button id="closeModal" class="px-4 py-2 bg-gray-500 text-white text-base font-medium rounded-md w-full shadow-sm hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-gray-300">
+                         Fermer
+                     </button>
+                 </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const submitBtn = document.getElementById('submitBtn');
+            const modal = document.getElementById('resultsModal');
+            const closeModalBtn = document.getElementById('closeModal');
+            const resultsContainer = document.getElementById('results-container');
+            const scoreElement = document.getElementById('score');
+
+            // --- CORRECT ANSWERS --- UPDATED FOR SHUFFLED VERSION
+            const correctAnswers = {
+                section1: {
+                    q1_1: 'F', q1_2: 'V', q1_3: 'V', q1_4: 'V', q1_5: 'F'
+                },
+                section3: [
+                    'fais', 'étudie', 'aime', 'es', 'dînons', 
+                    'regardons', 'adore', 'danse', 'reste', 'parle'
+                ],
+                section4: [
+                   "Comment ça va ?",
+                   "D'où viens-tu ?",
+                   "Es-tu professeur ?"
+                ],
+                section5: [
+                    'à', 'des', 'un', 'de', 'un', "d'", 'des', 'un', 'des', "d'"
+                ],
+                section6: [
+                    'ma', 'Nos', 'Notre', 'son', 'mes', 'Mon', 'vos', 'ta'
+                ]
+            };
+
+            submitBtn.addEventListener('click', function() {
+                let totalCorrect = 0;
+                let totalPossible = 0;
+                resultsContainer.innerHTML = ''; 
+
+                // --- Section I ---
+                totalPossible += 5;
+                const section1Div = document.createElement('div');
+                section1Div.innerHTML = '<h3 class="font-bold text-lg border-b pb-2 mb-2">I. Lecture</h3>';
+                for (let i = 1; i <= 5; i++) {
+                    const qName = `q1_${i}`;
+                    const userAnswer = document.querySelector(`input[name="${qName}"]:checked`)?.value;
+                    const correctAnswer = correctAnswers.section1[qName];
+                    const questionText = document.querySelector(`input[name="${qName}"]`).closest('.my-3').querySelector('p').innerText;
+                    const isCorrect = userAnswer && userAnswer.toLowerCase() === correctAnswer.toLowerCase();
+                    if (isCorrect) totalCorrect++;
+                    
+                    const resultHTML = `
+                        <div class="p-2 rounded ${isCorrect ? 'bg-green-100' : 'bg-red-100'}">
+                            <strong>${questionText}</strong><br>Votre réponse: ${userAnswer || 'Aucune'}. 
+                            <span class="font-bold">Réponse correcte: ${correctAnswer}</span>
+                        </div>`;
+                    section1Div.innerHTML += resultHTML;
+                }
+                resultsContainer.appendChild(section1Div);
+
+
+                // --- Section III ---
+                totalPossible += correctAnswers.section3.length;
+                const section3Div = document.createElement('div');
+                section3Div.innerHTML = '<h3 class="font-bold text-lg border-b pb-2 mb-2">III. Complétez le paragraphe</h3>';
+                correctAnswers.section3.forEach((answer, index) => {
+                    const inputId = `q3_${index + 1}`;
+                    const userAnswer = document.getElementById(inputId).value.trim();
+                    const isCorrect = userAnswer.toLowerCase() === answer.toLowerCase();
+                    if (isCorrect) totalCorrect++;
+                     section3Div.innerHTML += `
+                        <div class="p-2 rounded ${isCorrect ? 'bg-green-100' : 'bg-red-100'}">
+                           <strong>Blanc ${index + 1}:</strong> Votre réponse: "${userAnswer || 'Aucune'}". 
+                           <span class="font-bold">Réponse correcte: "${answer}"</span>
+                        </div>`;
+                });
+                resultsContainer.appendChild(section3Div);
+
+                // --- Section IV ---
+                const section4Div = document.createElement('div');
+                section4Div.innerHTML = '<h3 class="font-bold text-lg border-b pb-2 mb-2">IV. Quelle est la question? (Exemples)</h3>';
+                const section4Inputs = document.getElementById('section4').querySelectorAll('input');
+                section4Inputs.forEach((input, index) => {
+                    section4Div.innerHTML += `
+                        <div class="p-2 rounded bg-blue-100">
+                           <strong>Votre question ${index + 1}:</strong> "${input.value || 'Aucune'}"<br>
+                           <span class="font-bold">Exemple de réponse correcte:</span> "${correctAnswers.section4[index]}"
+                        </div>`;
+                });
+                resultsContainer.appendChild(section4Div);
+                
+                // --- Section V ---
+                totalPossible += correctAnswers.section5.length;
+                const section5Div = document.createElement('div');
+                section5Div.innerHTML = '<h3 class="font-bold text-lg border-b pb-2 mb-2">V. Articles et prépositions</h3>';
+                const section5Inputs = document.getElementById('section5').querySelectorAll('input');
+                section5Inputs.forEach((input, index) => {
+                    const userAnswer = input.value.trim();
+                    const correctAnswer = correctAnswers.section5[index];
+                    const isCorrect = userAnswer.toLowerCase() === correctAnswer.toLowerCase();
+                    if (isCorrect) totalCorrect++;
+                    section5Div.innerHTML += `
+                        <div class="p-2 rounded ${isCorrect ? 'bg-green-100' : 'bg-red-100'}">
+                           <strong>Blanc ${index + 1}:</strong> Votre réponse: "${userAnswer || 'Aucune'}". 
+                           <span class="font-bold">Réponse correcte: "${correctAnswer}"</span>
+                        </div>`;
+                });
+                resultsContainer.appendChild(section5Div);
+                
+                 // --- Section VI ---
+                totalPossible += correctAnswers.section6.length;
+                const section6Div = document.createElement('div');
+                section6Div.innerHTML = '<h3 class="font-bold text-lg border-b pb-2 mb-2">VI. Ma famille</h3>';
+                const section6Inputs = document.getElementById('section6').querySelectorAll('input');
+                section6Inputs.forEach((input, index) => {
+                    const userAnswer = input.value.trim();
+                    const correctAnswer = correctAnswers.section6[index];
+                    const isCorrect = userAnswer.toLowerCase() === correctAnswer.toLowerCase();
+                    if (isCorrect) totalCorrect++;
+                    section6Div.innerHTML += `
+                        <div class="p-2 rounded ${isCorrect ? 'bg-green-100' : 'bg-red-100'}">
+                           <strong>Blanc ${index + 1}:</strong> Votre réponse: "${userAnswer || 'Aucune'}". 
+                           <span class="font-bold">Réponse correcte: "${correctAnswer}"</span>
+                        </div>`;
+                });
+                resultsContainer.appendChild(section6Div);
+                
+                // Sections with personal answers
+                const personalSectionsDiv = document.createElement('div');
+                personalSectionsDiv.innerHTML = '<h3 class="font-bold text-lg border-b pb-2 mb-2">II & VII. Réponses personnelles</h3>';
+                 personalSectionsDiv.innerHTML += `<p class="p-2 bg-blue-100 rounded">Les sections II (Questions personnelles) et VII (Composition) sont des réponses ouvertes et n'ont pas été notées.</p>`;
+                resultsContainer.appendChild(personalSectionsDiv);
+
+
+                // --- Display Score ---
+                const percentage = totalPossible > 0 ? ((totalCorrect / totalPossible) * 100).toFixed(2) : 0;
+                scoreElement.innerHTML = `Votre score pour les sections notées: ${totalCorrect} / ${totalPossible} (${percentage}%)`;
+
+                modal.style.display = 'block';
+            });
+
+            closeModalBtn.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+
+            window.addEventListener('click', function(event) {
+                if (event.target == modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
